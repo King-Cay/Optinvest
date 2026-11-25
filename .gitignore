@@ -1,0 +1,9 @@
+#repertoires
+docs/
+data/
+
+#environnements python
+.env
+env/
+venv/
+
