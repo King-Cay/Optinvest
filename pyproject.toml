@@ -1,0 +1,10 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mon_projet"
+version = "0.1.0"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]

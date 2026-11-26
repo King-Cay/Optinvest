@@ -53,6 +53,7 @@ optinviset/
 ├── cpp_engine/                            # Solveur combinatoire natif en C++20
 ├── src/                                   # Pipeline Python (Données, Risque ML, Backtest)
 ├── tests/                                 # Tests unitaires et validation d'intégrité
+├── data/dataset                           #répertoire contenant les donnéesdes entreprises du S&P500
 └── notebooks/                             # Exploration, benchmarks et visualisation
 ```
 
